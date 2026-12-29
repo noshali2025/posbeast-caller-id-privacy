@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy – POS Beast Caller ID</title>
-<meta name="description" content="What the Android app POS Beast Caller ID reads, what it sends to the restaurant it is connected to, how long it is kept, and how to have it deleted.">
+<meta name="description" content="What the Android app POS Beast Caller ID reads, what it sends to the restaurant it is connected to, how it answers WhatsApp with the menu, how long data is kept, and how to have it deleted.">
 <meta name="theme-color" content="#115e59">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <style>
@@ -39,13 +39,14 @@ footer{max-width:46rem;margin:0 auto;padding:0 1.25rem 3rem;font-size:.86rem;col
 <body>
 <header><div>
     <img src="icon.svg" alt="">
-    <div><h1>Privacy Policy</h1><p>POS Beast Caller ID for Android · in force from 29 December 2026</p></div>
+    <div><h1>Privacy Policy</h1><p>POS Beast Caller ID for Android · in force from 30 December 2026</p></div>
 </div></header>
 <main>
     <section class="short">
         <h2>In short</h2>
         <ul>
             <li>The app shows a restaurant who is calling it, on the SIM or on WhatsApp. For that it sends the caller's <b>number</b>, for a WhatsApp call also the <b>name WhatsApp shows</b>, and whether the call was <b>answered or missed</b>.</li>
+            <li>If you turn on <b>The menu on WhatsApp</b> (from version 2.1), it also answers people who write to you on WhatsApp with the restaurant's menu, in words you have seen before. For that it sends the <b>number or the name</b> of whoever wrote. <b>What they wrote never leaves the phone.</b></li>
             <li>This goes to <b>one place only</b>: the POS Beast account of the restaurant the phone was connected to, over an encrypted connection.</li>
             <li>It <b>never</b> sends messages, recordings, your contact list, other notifications or your location.</li>
             <li>No advertising, no tracking, and nothing is sold.</li>
@@ -66,9 +67,10 @@ footer{max-width:46rem;margin:0 auto;padding:0 1.25rem 3rem;font-size:.86rem;col
             <tr><td>The number that is calling</td><td>When the phone rings, on the SIM or on WhatsApp</td><td>The restaurant's POS shows who it is and fills in the delivery</td></tr>
             <tr><td>The name WhatsApp shows for the caller</td><td>With a call on WhatsApp or WhatsApp Business</td><td>The same, also when WhatsApp shows no number</td></tr>
             <tr><td>Whether the call was answered or missed</td><td>When it stops ringing</td><td>The POS stops ringing, and missed calls are not forgotten</td></tr>
-            <tr><td>That the phone is connected, and which calls it may see (SIM, WhatsApp)</td><td>With every call, and about every 15 minutes</td><td>The restaurant's settings show whether the phone works</td></tr>
+            <tr><td>The number of somebody who writes on WhatsApp, or the name WhatsApp shows for them, and whether one of the restaurant's words, such as “menu”, was in the message</td><td>Only while you have The menu on WhatsApp turned on, and only for people who are to be answered</td><td>The restaurant's software makes the link to the menu for them, and can tell them how their order is going</td></tr>
+            <tr><td>That the phone is connected, which calls it may see (SIM, WhatsApp), and whether it answers with the menu</td><td>With each of these, and about every 15 minutes</td><td>The restaurant's settings show whether the phone works</td></tr>
         </table></div>
-        <p>The time of a call is the time at which it reaches our server. As with every connection on the internet, our server also sees the phone's IP address; it is used to answer the phone and to protect the server, and for nothing else.</p>
+        <p>The time of a call or a message is the time at which it reaches our server. As with every connection on the internet, our server also sees the phone's IP address; it is used to answer the phone and to protect the server, and for nothing else.</p>
         <p>Before a phone is connected, and in the demo (“Try it without an account”), the app sends nothing at all.</p>
     </section>
 
@@ -78,30 +80,43 @@ footer{max-width:46rem;margin:0 auto;padding:0 1.25rem 3rem;font-size:.86rem;col
             <li><b>Who is calling on the SIM.</b> Android asks the app before the phone rings, once you have chosen it as the phone's caller ID app. The app always lets the call through. It blocks and silences nothing.</li>
             <li><b>That a call was answered or has ended</b> (permission “Phone”). The app makes no calls, and it cannot hear them.</li>
             <li><b>Contacts</b>, if you allow it. When somebody calls who is saved on the phone, the app looks up that one person, to find the number that belongs to the call. That number is sent with the call. The contact list is not copied, kept or sent.</li>
-            <li><b>WhatsApp's notification of a call</b> (permission “Notification access”), if you allow it. Android gives an app with this permission sight of all notifications. This app uses only those of an incoming or running call on WhatsApp or WhatsApp Business. All others, messages included, are ignored; nothing of them is kept or sent.</li>
-            <li><b>The last five calls</b> are kept on the phone, so that the app can show them. They are gone when you press <i>Disconnect</i> or remove the app.</li>
+            <li><b>WhatsApp's notification of a call</b> (permission “Notification access”), if you allow it. Android gives an app with this permission sight of all notifications. For showing calls this app uses only those of an incoming or running call on WhatsApp or WhatsApp Business. All others, messages included, are ignored; nothing of them is kept or sent.</li>
+            <li><b>WhatsApp's notification of a message</b>, only if you turn on <i>The menu on WhatsApp</i>. See below.</li>
+            <li><b>The last five calls</b>, and the last five people who were answered with the menu, are kept on the phone, so that the app can show them. They are gone when you press <i>Disconnect</i> or remove the app.</li>
         </ul>
         <p>Every one of these can be taken back at any time in Android's settings. The app uses no advertising ID and no analytics, and has no code from other companies in it.</p>
     </section>
 
     <section>
+        <h2>Answering WhatsApp with the menu</h2>
+        <p>This is off until you turn it on, and is there from version 2.1 of the app. Before it begins, the app shows you the text it will send, who will get it and how often, and asks whether you agree.</p>
+        <ul>
+            <li>It then looks at messages from one person to the WhatsApp or WhatsApp Business you have chosen on that phone. <b>Groups are left out</b>, and people saved on the phone as well if the restaurant wants it so.</li>
+            <li>It looks at who wrote, and whether one of the restaurant's words is in the message. This happens on the phone. <b>What was written is not kept and not sent</b>, not to us either.</li>
+            <li>It answers through the reply button of WhatsApp's own notification, in your name, with the text you have seen and a link to the menu. When the person orders, it tells them in the same way that the order has arrived, was accepted, and is on its way.</li>
+            <li>The link is personal. The browser that opens it first gets a cookie, so that the name, number and address can be filled in; passed on to somebody else, the link shows the menu and nothing of that person. The cookie is used for nothing else and ends after 180 days.</li>
+            <li>You can turn it off in the app at any time, and change the text in the restaurant's POS Beast account.</li>
+        </ul>
+    </section>
+    <section>
         <h2>Who sees it</h2>
-        <p>The calls are in the account of the restaurant the phone is connected to, and are seen by those of its staff who may work with its POS. Our own support looks into an account only to answer a request for help, and every such visit is in the account's history. The calls are stored on servers rented from our hosting provider. We do not sell them, do not give them to advertisers and do not combine them with other data. We pass data on only where a law obliges us to.</p>
+        <p>The calls, and who was sent the menu, are in the account of the restaurant the phone is connected to, and are seen by those of its staff who may work with its POS or its settings. Our own support looks into an account only to answer a request for help, and every such visit is in the account's history. The calls are stored on servers rented from our hosting provider. We do not sell them, do not give them to advertisers and do not combine them with other data. We pass data on only where a law obliges us to.</p>
     </section>
 
     <section>
         <h2>How long it is kept, and how to have it deleted</h2>
         <ul>
             <li>Calls are deleted from our servers after 60 days.</li>
+            <li>Who was sent the menu is deleted after 180 days without a new message. An order that was placed is the restaurant's, and is kept by it like every other order.</li>
             <li><i>Disconnect</i> in the app, or the bin beside the phone under Settings → Integrations → Caller ID in the restaurant's account, stops it at once.</li>
             <li>To have calls deleted sooner, write to <a href="mailto:info@arriverr.com?subject=Caller%20ID%3A%20delete%20my%20data">info@arriverr.com</a> from the restaurant's account, or say which number it is about. We delete them within seven days and confirm it. Step by step: <a href="/delete">Delete your data</a>.</li>
-            <li>You called a restaurant and would like to know what it has stored about you, or have it corrected or deleted? Ask the restaurant, or write to us: we will help it do so.</li>
+            <li>You called or wrote to a restaurant and would like to know what it has stored about you, or have it corrected or deleted? Ask the restaurant, or write to us: we will help it do so.</li>
         </ul>
     </section>
 
     <section>
         <h2>Security</h2>
-        <p>The app from Google Play sends over HTTPS only. Every phone has a key of its own, which can report a call and can read nothing. A restaurant can make it useless with one press by removing the phone.</p>
+        <p>The app from Google Play sends over HTTPS only. Every phone has a key of its own, which can report a call or a message to be answered, and gets nothing back but the words to answer with. A restaurant can make it useless with one press by removing the phone.</p>
     </section>
 
     <section>
